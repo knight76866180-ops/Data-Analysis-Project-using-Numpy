@@ -9,6 +9,6 @@ Reshaping arrays
 Broadcasting
 Basic linear algebra operations
 
-This project marks the beginning of my journey into Python's data science ecosystem and serves as a foundation for learning libraries like Pandas, Matplotlib, and Scikit-learn.
+This project marks the beginning of my journey into Python's data Analystics ecosystem and serves as a foundation for learning libraries like Pandas, Matplotlib, and Seaborn
 
-Tech Stack: Python, NumP
+Tech Stack: Python, NumPy , Pandas , Matplotlib , Seaborn
